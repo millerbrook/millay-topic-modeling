@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Millay Topic Modeling Demo"
+message: "If you use this project, please cite it using the metadata below."
+authors:
+  - family-names: Miller
+    given-names: Brook
+version: 0.1.0
+date-released: 2025-09-10
+license: MIT
+repository-code: https://github.com/millerbrook/millay-topic-modeling
